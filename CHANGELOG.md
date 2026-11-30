@@ -1,3 +1,5 @@
+## v0.2.0 - 2026-11-30
+- Docs release: quick start and usage sections clarified.
 - 2026-11-23: verified the default configuration works with the current version
 # Changelog
 
